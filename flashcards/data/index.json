@@ -1,6 +1,6 @@
 {
  "formato": "codice360x-index-v2",
- "versao": "4.26.1",
+ "versao": "4.26.2",
  "colecoes": [
   {
    "id": "ouro",
@@ -79,7 +79,7 @@
    "nome": "Jornal 360 · Pílulas do Dia",
    "icone": "📰",
    "descricao": "Um baralho por edição do Jornal Diário 360 com os conceitos das Pílulas do Dia (TEMI, R3, POCUS, ECG e VM), fontes citadas e link para a edição completa no celular.",
-   "cards": 155
+   "cards": 168
   }
  ],
  "decks": [
@@ -4226,6 +4226,20 @@
   },
   {
    "colecao": "j360",
+   "arquivo": "data/decks/j360-2026-11-30.json",
+   "tema": "30/11/2026 · nº 022 · Segunda de luto e de taças: morre Eunício Oliveira, ex-presidente do Senado; Palmeiras tetra da Libertadores e Fortaleza de volta à Série A; dólar cai 7% na semana; véspera do Dia Mundial de Luta contra a AIDS; nas Pílulas, IOT de sequência rápida e início da TARV",
+   "cards": 13,
+   "subtemas": [
+    "🏆 TEMI",
+    "🔊 POCUS",
+    "🩺 R3",
+    "🫀 ECG",
+    "🫁 VM"
+   ],
+   "pacote": "pack-9-j360"
+  },
+  {
+   "colecao": "j360",
    "arquivo": "data/decks/j360-2026-11-27.json",
    "tema": "27/11/2026 · nº 021 · Sexta de Black Friday e dos 325 anos de Celsius: Trabuco aceita a Fazenda de 2027, a Bolsa sobe 6,07% e o dólar cai a R$ 5,744; estreia a Neurodiversidade 360; nas Pílulas, sedação e delirium",
    "cards": 15,
@@ -4512,11 +4526,11 @@
    "gz": "data/packs/pack-9-j360.gz.txt",
    "enc": "b64",
    "json": "data/packs/pack-9-j360.json",
-   "sha": "274c7eeddbe625b0",
-   "decks": 11,
-   "cards": 155,
-   "bytes": 111834,
-   "gzbytes": 25524
+   "sha": "ec74fa42fdf4e3d7",
+   "decks": 12,
+   "cards": 168,
+   "bytes": 121615,
+   "gzbytes": 27860
   }
  ]
 }
