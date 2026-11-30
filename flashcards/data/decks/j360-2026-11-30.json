@@ -1,0 +1,162 @@
+{
+"formato": "codice360x-v1",
+"baralho": "📰 Jornal 360 · Pílulas do Dia::30/11/2026 · nº 022 · Segunda de luto e de taças: morre Eunício Oliveira, ex-presidente do Senado; Palmeiras tetra da Libertadores e Fortaleza de volta à Série A; dólar cai 7% na semana; véspera do Dia Mundial de Luta contra a AIDS; nas Pílulas, IOT de sequência rápida e início da TARV",
+"cards": [
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🏆 TEMI</div>Única confirmação confiável da posição do tubo traqueal?",
+"verso": "Capnografia com curva contínua (vários ciclos).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Ausculta, embaçamento e expansão do tórax não confirmam.",
+"fonte": "Higgs A et al., Br J Anaesth 2018 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🏆 TEMI</div>Pré-oxigenação no paciente hipoxêmico que vai ser intubado?",
+"verso": "VNI com FiO₂ máxima: hipoxemia 9,1% × 18,5% com máscara (PREOXI).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Máscara com reservatório sozinha oxigena menos no hipoxêmico grave.",
+"fonte": "Gibbs KW et al., N Engl J Med 2024 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🏆 TEMI</div>Ventilar com bolsa-válvula entre a indução e a laringoscopia?",
+"verso": "Sim, com pressão baixa: hipoxemia grave 10,9% × 22,8% (PREVENT).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "A &#x27;regra&#x27; de nunca ventilar na sequência rápida não vale para o crítico hipoxêmico.",
+"fonte": "Casey JD et al., N Engl J Med 2019 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🏆 TEMI</div>Doses de bloqueador na sequência rápida?",
+"verso": "Rocurônio 1,2 mg/kg ou succinilcolina 1,5 mg/kg.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Succinilcolina contraindicada na hipercalemia, no queimado após 48–72 h, na rabdomiólise e na hipertermia maligna.",
+"fonte": "Higgs A et al., Br J Anaesth 2018 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🏆 TEMI</div>Videolaringoscópio ou laringoscopia direta no crítico?",
+"verso": "Vídeo: sucesso na 1ª tentativa de 85,1% × 70,8% (DEVICE).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Sucesso na 1ª tentativa importa porque cada nova tentativa aumenta hipoxemia e parada.",
+"fonte": "Prekker ME et al., N Engl J Med 2023 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"TEMI"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🩺 R3</div>Esquema inicial preferencial de TARV no SUS?",
+"verso": "Tenofovir + lamivudina + dolutegravir.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Com HBsAg reagente, nunca tirar tenofovir + lamivudina: risco de reativar hepatite B.",
+"fonte": "Ministério da Saúde, PCDT HIV em adultos · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🩺 R3</div>Meningite criptocócica: quando iniciar a TARV?",
+"verso": "Após 4 a 6 semanas de antifúngico.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "No COAT, o início precoce teve mais óbito em 26 semanas: 45% × 30%.",
+"fonte": "Boulware DR et al., N Engl J Med 2014 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🩺 R3</div>Dolutegravir com rifampicina?",
+"verso": "50 mg de 12/12 h durante a rifampicina e por 2 semanas depois.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "A rifampicina induz o metabolismo e derruba o nível do dolutegravir.",
+"fonte": "Ministério da Saúde, PCDT HIV em adultos · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🩺 R3</div>Pneumocistose com PaO₂ &lt; 70 mmHg: o que associar ao SMX-TMP?",
+"verso": "Prednisona 40 mg 2×/dia por 5 dias, 40 mg/dia por 5 dias e 20 mg/dia por 11 dias, nas primeiras 72 h.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Piora após iniciar TARV com CD4 subindo é SIRI, não falha.",
+"fonte": "Bozzette SA et al., N Engl J Med 1990 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"R3"
+]
+},
+{
+"subtema": "🔊 POCUS",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🔊 POCUS</div>Hipotensão súbita após ventilar com pressão positiva e pulmão sem deslizamento?",
+"verso": "Pensar em pneumotórax hipertensivo (canal 'tanque' do RUSH).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "VCI larga no intubado não prova sobrecarga: a PEEP distende a cava.",
+"fonte": "Perera P et al., Emerg Med Clin North Am 2010 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"POCUS"
+]
+},
+{
+"subtema": "🫀 ECG",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🫀 ECG</div>QRS estreito, regular, sem onda P, a 45 bpm?",
+"verso": "Ritmo de escape juncional.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "P retrógrada (negativa em DII, DIII e aVF) pode vir logo antes ou depois do QRS.",
+"fonte": "Goldberger AL, Clinical Electrocardiography · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"ECG"
+]
+},
+{
+"subtema": "🫀 ECG",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🫀 ECG</div>RIVA após reperfusão do infarto: tratar?",
+"verso": "Em geral, não: é autolimitado; observar.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Suprimir escape ventricular com lidocaína ou amiodarona pode levar à assistolia.",
+"fonte": "Goldberger AL, Clinical Electrocardiography · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"ECG"
+]
+},
+{
+"subtema": "🫁 VM",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 30/11/2026 · 🫁 VM</div>Critérios do PROSEVA para posição prona?",
+"verso": "SDRA com P/F < 150, FiO₂ ≥ 0,6 e PEEP ≥ 5, sessões de pelo menos 16 h.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "O benefício é sobrevida (16,0% × 32,8% em 28 dias), não só oxigenação; prona tardia e curta perde efeito.",
+"fonte": "Guérin C et al., N Engl J Med 2013 · Pílulas do Dia, Jornal Diário 360 (30/11/2026)",
+"tags": [
+"J360",
+"J360_2026-11-30",
+"VM"
+]
+}
+]
+}

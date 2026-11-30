@@ -1,0 +1,99 @@
+{
+ "data": "2026-11-30",
+ "numero": 22,
+ "tema": "Segunda de luto e de taças: morre Eunício Oliveira, ex-presidente do Senado; Palmeiras tetra da Libertadores e Fortaleza de volta à Série A; dólar cai 7% na semana; véspera do Dia Mundial de Luta contra a AIDS; nas Pílulas, IOT de sequência rápida e início da TARV",
+ "jornal": "https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-11-30/index.html#p8",
+ "cards": [
+  [
+   "TEMI",
+   "Única confirmação confiável da posição do tubo traqueal?",
+   "Capnografia com curva contínua (vários ciclos).",
+   "Ausculta, embaçamento e expansão do tórax não confirmam.",
+   "Higgs A et al., Br J Anaesth 2018"
+  ],
+  [
+   "TEMI",
+   "Pré-oxigenação no paciente hipoxêmico que vai ser intubado?",
+   "VNI com FiO₂ máxima: hipoxemia 9,1% × 18,5% com máscara (PREOXI).",
+   "Máscara com reservatório sozinha oxigena menos no hipoxêmico grave.",
+   "Gibbs KW et al., N Engl J Med 2024"
+  ],
+  [
+   "TEMI",
+   "Ventilar com bolsa-válvula entre a indução e a laringoscopia?",
+   "Sim, com pressão baixa: hipoxemia grave 10,9% × 22,8% (PREVENT).",
+   "A 'regra' de nunca ventilar na sequência rápida não vale para o crítico hipoxêmico.",
+   "Casey JD et al., N Engl J Med 2019"
+  ],
+  [
+   "TEMI",
+   "Doses de bloqueador na sequência rápida?",
+   "Rocurônio 1,2 mg/kg ou succinilcolina 1,5 mg/kg.",
+   "Succinilcolina contraindicada na hipercalemia, no queimado após 48–72 h, na rabdomiólise e na hipertermia maligna.",
+   "Higgs A et al., Br J Anaesth 2018"
+  ],
+  [
+   "TEMI",
+   "Videolaringoscópio ou laringoscopia direta no crítico?",
+   "Vídeo: sucesso na 1ª tentativa de 85,1% × 70,8% (DEVICE).",
+   "Sucesso na 1ª tentativa importa porque cada nova tentativa aumenta hipoxemia e parada.",
+   "Prekker ME et al., N Engl J Med 2023"
+  ],
+  [
+   "R3",
+   "Esquema inicial preferencial de TARV no SUS?",
+   "Tenofovir + lamivudina + dolutegravir.",
+   "Com HBsAg reagente, nunca tirar tenofovir + lamivudina: risco de reativar hepatite B.",
+   "Ministério da Saúde, PCDT HIV em adultos"
+  ],
+  [
+   "R3",
+   "Meningite criptocócica: quando iniciar a TARV?",
+   "Após 4 a 6 semanas de antifúngico.",
+   "No COAT, o início precoce teve mais óbito em 26 semanas: 45% × 30%.",
+   "Boulware DR et al., N Engl J Med 2014"
+  ],
+  [
+   "R3",
+   "Dolutegravir com rifampicina?",
+   "50 mg de 12/12 h durante a rifampicina e por 2 semanas depois.",
+   "A rifampicina induz o metabolismo e derruba o nível do dolutegravir.",
+   "Ministério da Saúde, PCDT HIV em adultos"
+  ],
+  [
+   "R3",
+   "Pneumocistose com PaO₂ < 70 mmHg: o que associar ao SMX-TMP?",
+   "Prednisona 40 mg 2×/dia por 5 dias, 40 mg/dia por 5 dias e 20 mg/dia por 11 dias, nas primeiras 72 h.",
+   "Piora após iniciar TARV com CD4 subindo é SIRI, não falha.",
+   "Bozzette SA et al., N Engl J Med 1990"
+  ],
+  [
+   "POCUS",
+   "Hipotensão súbita após ventilar com pressão positiva e pulmão sem deslizamento?",
+   "Pensar em pneumotórax hipertensivo (canal 'tanque' do RUSH).",
+   "VCI larga no intubado não prova sobrecarga: a PEEP distende a cava.",
+   "Perera P et al., Emerg Med Clin North Am 2010"
+  ],
+  [
+   "ECG",
+   "QRS estreito, regular, sem onda P, a 45 bpm?",
+   "Ritmo de escape juncional.",
+   "P retrógrada (negativa em DII, DIII e aVF) pode vir logo antes ou depois do QRS.",
+   "Goldberger AL, Clinical Electrocardiography"
+  ],
+  [
+   "ECG",
+   "RIVA após reperfusão do infarto: tratar?",
+   "Em geral, não: é autolimitado; observar.",
+   "Suprimir escape ventricular com lidocaína ou amiodarona pode levar à assistolia.",
+   "Goldberger AL, Clinical Electrocardiography"
+  ],
+  [
+   "VM",
+   "Critérios do PROSEVA para posição prona?",
+   "SDRA com P/F < 150, FiO₂ ≥ 0,6 e PEEP ≥ 5, sessões de pelo menos 16 h.",
+   "O benefício é sobrevida (16,0% × 32,8% em 28 dias), não só oxigenação; prona tardia e curta perde efeito.",
+   "Guérin C et al., N Engl J Med 2013"
+  ]
+ ]
+}
