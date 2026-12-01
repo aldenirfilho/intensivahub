@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-01",
+ "numero": 23,
+ "tema": "Terça do Dia Mundial de Luta contra a AIDS: Conitec barra a PrEP injetável no SUS pelo preço, Eunício é velado no Congresso, Sobral corta gratificações e a Bolsa fecha novembro com +6,21%; nas Pílulas, nutrição no crítico e obesidade com GLP-1",
+ "jornal": "https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-01/index.html#p8",
+ "cards": [
+  [
+   "TEMI · Nutrição",
+   "Quando iniciar dieta enteral no crítico?",
+   "Nas primeiras 24–48 h, com a hemodinâmica estável (vasopressor estável ou em queda).",
+   "Não precisa esperar ruído hidroaéreo nem evacuação.",
+   "ESPEN 2023"
+  ],
+  [
+   "TEMI · Nutrição",
+   "Meta calórica sem calorimetria indireta?",
+   "20–25 kcal/kg/dia como alvo, com oferta hipocalórica (≤ 70%) na 1ª semana.",
+   "Hiperalimentar é dano; NUTRIREA-3 não mostrou pior mortalidade com oferta baixa.",
+   "ESPEN 2023; NUTRIREA-3 (2023)"
+  ],
+  [
+   "TEMI · Nutrição",
+   "Quantas kcal tem 1 mL de propofol 1%?",
+   "1,1 kcal/mL (emulsão lipídica).",
+   "Esquecer de somar o propofol leva à hiperalimentação.",
+   "Bula; ESPEN 2023"
+  ],
+  [
+   "TEMI · Nutrição",
+   "Proteína no obeso crítico (ASPEN/SCCM 2016)?",
+   "2,0 g/kg de peso ideal (IMC 30–40) e até 2,5 g/kg (IMC ≥ 40); calorias 11–14 kcal/kg de peso atual (IMC 30–50).",
+   "Usar peso atual para proteína superestima a dose.",
+   "ASPEN/SCCM 2016"
+  ],
+  [
+   "TEMI · Nutrição",
+   "Medir volume residual gástrico de rotina previne PAV?",
+   "Não: NUTRIREA-1 mostrou não inferioridade sem medir (PAV 16,7 × 15,8%).",
+   "Glutamina IV no choque aumentou a mortalidade (REDOXS).",
+   "Reignier, JAMA 2013; Heyland, NEJM 2013"
+  ],
+  [
+   "R3 · Obesidade",
+   "Indicação de remédio antiobesidade?",
+   "IMC ≥ 30, ou ≥ 27 com comorbidade, junto com dieta e atividade física.",
+   "IMC sozinho erra em idoso e musculoso.",
+   "Bulas; Comissão Lancet 2025"
+  ],
+  [
+   "R3 · Obesidade",
+   "Perda de peso nos ensaios STEP 1 e SURMOUNT-1?",
+   "Semaglutida 2,4 mg: −14,9% × −2,4% (68 sem); tirzepatida 15 mg: −20,9% × −3,1% (72 sem).",
+   "Parar o remédio leva a reganho de cerca de 2/3 em 1 ano.",
+   "NEJM 2021; NEJM 2022"
+  ],
+  [
+   "R3 · Obesidade",
+   "Contraindicação clássica dos agonistas de GLP-1?",
+   "História pessoal ou familiar de carcinoma medular de tireoide ou NEM 2; suspender na gravidez.",
+   "Hipoglicemia é rara sem insulina ou sulfonilureia.",
+   "Bulas Anvisa"
+  ],
+  [
+   "R3 · Obesidade",
+   "Uso de GLP-1 e sedação/IOT: qual o risco?",
+   "Esvaziamento gástrico lento e aspiração; avaliar última dose, dieta líquida 24 h antes nos de maior risco e POCUS gástrico.",
+   "Jejum de 8 h não garante estômago vazio.",
+   "Orientação multissocietária 2024"
+  ],
+  [
+   "POCUS",
+   "O que são as linhas A?",
+   "Artefato de reverberação da pleura com ar embaixo.",
+   "Aparecem no pulmão normal e no pneumotórax: quem separa é o deslizamento.",
+   "Lichtenstein, Chest 2015"
+  ],
+  [
+   "POCUS",
+   "Área clara atrás de estrutura escura e redonda indica?",
+   "Reforço acústico posterior: conteúdo líquido (vesícula, bexiga, cisto).",
+   "Sombra acústica é o oposto: cálculo, osso ou gás.",
+   "Física do ultrassom"
+  ],
+  [
+   "ECG",
+   "Espícula de marca-passo sem QRS logo depois?",
+   "Falha de captura (eletrodo, hipercalemia, acidose, isquemia, bateria).",
+   "No transcutâneo, confirme captura pelo pulso femoral, não pelo monitor.",
+   "Goldberger; ACC/AHA/HRS 2018"
+  ],
+  [
+   "ECG",
+   "O que o ímã faz sobre um marca-passo?",
+   "Modo assíncrono em frequência fixa.",
+   "No CDI, o ímã suspende os choques e não muda a estimulação.",
+   "ACC/AHA/HRS 2018"
+  ],
+  [
+   "VM",
+   "Manobra de recrutamento de rotina na SDRA?",
+   "Não: no ART, óbito em 28 dias de 55,3% × 49,3% e barotrauma de 5,6% × 1,6%.",
+   "Melhorar a P/F após a manobra não prova benefício.",
+   "ART, JAMA 2017; ESICM 2023"
+  ]
+ ]
+}
