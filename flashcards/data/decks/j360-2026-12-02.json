@@ -1,0 +1,174 @@
+{
+"formato": "codice360x-v1",
+"baralho": "📰 Jornal 360 · Pílulas do Dia::02/12/2026 · nº 024 · Quarta de PIB e de rodada final: IBGE divulga o 3º trimestre com prévias negativas, Alckmin confirmado na futura Segurança Pública, HIV/aids em tripla queda e dez jogos decidem a Série B; nas Pílulas, PCR intra-hospitalar e SCA sem supra",
+"cards": [
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🏆 TEMI</div>Assistolia: quando dar a 1ª adrenalina?",
+"verso": "O quanto antes: 1 mg IV/IO, repetir a cada 3–5 min<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "No ritmo chocável é diferente: só depois que os choques iniciais falharem",
+"fonte": "AHA 2025, Parte 9 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🏆 TEMI</div>Meta de tempo até o 1º choque na FV intra-hospitalar?",
+"verso": "≤ 2 min; com atraso, a sobrevida caiu de 39,3% para 22,2%<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Checar pulso logo após o choque: não, são 2 min de RCP",
+"fonte": "Chan PS, NEJM 2008 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🏆 TEMI</div>Vasopressina, cálcio ou bicarbonato de rotina na PCR?",
+"verso": "Não (classe 3, sem benefício)<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Cálcio e bicarbonato ficam para causas específicas (hipercalemia, intoxicações)",
+"fonte": "AHA 2025, Parte 9 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🏆 TEMI</div>EtCO₂ &lt; 10 mmHg após 20 min de SAV: o que significa?",
+"verso": "No intubado, entra numa decisão multimodal de encerrar<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "No não intubado, nenhum corte de EtCO₂ (classe 3: dano)",
+"fonte": "AHA 2025, Parte 9 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🏆 TEMI</div>Comatoso pós-RCE: temperatura-alvo e duração?",
+"verso": "32–37,5 °C por ≥ 36 h; reaquecer ≤ 0,5 °C/h<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "33 °C não venceu a normotermia (TTM2: 50 × 48%)",
+"fonte": "AHA 2025, Parte 11; TTM2 2021 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🏆 TEMI</div>Pós-RCE: alvos de SpO₂, PaCO₂ e PAM?",
+"verso": "SpO₂ 90–98%, PaCO₂ 35–45, PAM ≥ 65<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "A meta de pressão sistólica saiu da diretriz",
+"fonte": "AHA 2025, Parte 11 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"TEMI"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🩺 R3</div>SCA sem supra: critérios de alto risco para cateterismo em &lt; 24 h?",
+"verso": "IAMSSST confirmado, ST/T dinâmico, supra transitório ou GRACE > 140<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Caiu de classe I para IIa na ESC 2023",
+"fonte": "ESC 2023 SCA · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🩺 R3</div>Pré-tratar com P2Y12 se o cateterismo será em &lt; 24 h?",
+"verso": "Não de rotina<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Só se considera (IIb) se o cateterismo passar de 24 h",
+"fonte": "ESC 2023 SCA · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🩺 R3</div>Prasugrel: dose e contraindicação?",
+"verso": "60 mg → 10 mg/dia (5 mg se < 60 kg)<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Contraindicado com AVC ou AIT prévio",
+"fonte": "ESC 2023, tabela 6 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🩺 R3</div>Prasugrel × ticagrelor na ICP?",
+"verso": "Prasugrel preferível: 6,9 × 9,3% de óbito, IAM ou AVC em 1 ano<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Sangramento sem diferença significativa (4,8 × 5,4%)",
+"fonte": "ISAR-REACT 5, NEJM 2019 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🩺 R3</div>Fondaparinux em quem vai à ICP?",
+"verso": "Exige bolus de HNF na sala<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Sozinho aumentou trombose de cateter (OASIS-5); evitar se ClCr &lt; 20",
+"fonte": "ESC 2023; OASIS-5 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"R3"
+]
+},
+{
+"subtema": "🔊 POCUS",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🔊 POCUS</div>Aorta abdominal: corte para aneurisma e como medir?",
+"verso": "≥ 3 cm, de parede externa a parede externa, em corte transversal<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Trombo mural faz a luz parecer normal; POCUS não exclui ruptura retroperitoneal",
+"fonte": "Metanálise POCUS AAA 2025 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"POCUS"
+]
+},
+{
+"subtema": "🫀 ECG",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🫀 ECG</div>FA larga, irregular, a 260/min, estável: tratamento?",
+"verso": "Procainamida ou ibutilida IV; se instável, cardioversão sincronizada<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Adenosina, verapamil, digoxina, betabloqueador e amiodarona IV podem precipitar FV",
+"fonte": "ACC/AHA/HRS 2015 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"ECG"
+]
+},
+{
+"subtema": "🫁 VM",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 02/12/2026 · 🫁 VM</div>FR 32 e VC 250 mL no TRE: índice FR/VC?",
+"verso": "128: acima de 105, falha provável<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Abaixo de 105 não garante extubação; VC sempre em litros",
+"fonte": "Yang e Tobin, NEJM 1991 · Pílulas do Dia, Jornal Diário 360 (02/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-02",
+"VM"
+]
+}
+]
+}

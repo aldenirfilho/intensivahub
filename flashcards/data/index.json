@@ -1,6 +1,6 @@
 {
  "formato": "codice360x-index-v2",
- "versao": "4.26.4",
+ "versao": "4.26.5",
  "colecoes": [
   {
    "id": "ouro",
@@ -79,7 +79,7 @@
    "nome": "Jornal 360 · Pílulas do Dia",
    "icone": "📰",
    "descricao": "Um baralho por edição do Jornal Diário 360 com os conceitos das Pílulas do Dia (TEMI, R3, POCUS, ECG e VM), fontes citadas e link para a edição completa no celular.",
-   "cards": 182
+   "cards": 196
   }
  ],
  "decks": [
@@ -4226,6 +4226,20 @@
   },
   {
    "colecao": "j360",
+   "arquivo": "data/decks/j360-2026-12-02.json",
+   "tema": "02/12/2026 · nº 024 · Quarta de PIB e de rodada final: IBGE divulga o 3º trimestre com prévias negativas, Alckmin confirmado na futura Segurança Pública, HIV/aids em tripla queda e dez jogos decidem a Série B; nas Pílulas, PCR intra-hospitalar e SCA sem supra",
+   "cards": 14,
+   "subtemas": [
+    "🏆 TEMI",
+    "🔊 POCUS",
+    "🩺 R3",
+    "🫀 ECG",
+    "🫁 VM"
+   ],
+   "pacote": "pack-9-j360"
+  },
+  {
+   "colecao": "j360",
    "arquivo": "data/decks/j360-2026-12-01.json",
    "tema": "01/12/2026 · nº 023 · Terça do Dia Mundial de Luta contra a AIDS: Conitec barra a PrEP injetável no SUS pelo preço, Eunício é velado no Congresso, Sobral corta gratificações e a Bolsa fecha novembro com +6,21%; nas Pílulas, nutrição no crítico e obesidade com GLP-1",
    "cards": 14,
@@ -4540,11 +4554,11 @@
    "gz": "data/packs/pack-9-j360.gz.txt",
    "enc": "b64",
    "json": "data/packs/pack-9-j360.json",
-   "sha": "3cd370ea6c21f739",
-   "decks": 13,
-   "cards": 182,
-   "bytes": 132091,
-   "gzbytes": 30216
+   "sha": "505ba92c4a02d404",
+   "decks": 14,
+   "cards": 196,
+   "bytes": 141797,
+   "gzbytes": 32276
   }
  ]
 }
