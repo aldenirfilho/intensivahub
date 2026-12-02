@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-02",
+ "numero": 24,
+ "tema": "Quarta de PIB e de rodada final: IBGE divulga o 3º trimestre com prévias negativas, Alckmin confirmado na futura Segurança Pública, HIV/aids em tripla queda e dez jogos decidem a Série B; nas Pílulas, PCR intra-hospitalar e SCA sem supra",
+ "jornal": "https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-02/index.html#p8",
+ "cards": [
+  [
+   "TEMI",
+   "Assistolia: quando dar a 1ª adrenalina?",
+   "O quanto antes: 1 mg IV/IO, repetir a cada 3–5 min",
+   "No ritmo chocável é diferente: só depois que os choques iniciais falharem",
+   "AHA 2025, Parte 9"
+  ],
+  [
+   "TEMI",
+   "Meta de tempo até o 1º choque na FV intra-hospitalar?",
+   "≤ 2 min; com atraso, a sobrevida caiu de 39,3% para 22,2%",
+   "Checar pulso logo após o choque: não, são 2 min de RCP",
+   "Chan PS, NEJM 2008"
+  ],
+  [
+   "TEMI",
+   "Vasopressina, cálcio ou bicarbonato de rotina na PCR?",
+   "Não (classe 3, sem benefício)",
+   "Cálcio e bicarbonato ficam para causas específicas (hipercalemia, intoxicações)",
+   "AHA 2025, Parte 9"
+  ],
+  [
+   "TEMI",
+   "EtCO₂ < 10 mmHg após 20 min de SAV: o que significa?",
+   "No intubado, entra numa decisão multimodal de encerrar",
+   "No não intubado, nenhum corte de EtCO₂ (classe 3: dano)",
+   "AHA 2025, Parte 9"
+  ],
+  [
+   "TEMI",
+   "Comatoso pós-RCE: temperatura-alvo e duração?",
+   "32–37,5 °C por ≥ 36 h; reaquecer ≤ 0,5 °C/h",
+   "33 °C não venceu a normotermia (TTM2: 50 × 48%)",
+   "AHA 2025, Parte 11; TTM2 2021"
+  ],
+  [
+   "TEMI",
+   "Pós-RCE: alvos de SpO₂, PaCO₂ e PAM?",
+   "SpO₂ 90–98%, PaCO₂ 35–45, PAM ≥ 65",
+   "A meta de pressão sistólica saiu da diretriz",
+   "AHA 2025, Parte 11"
+  ],
+  [
+   "R3",
+   "SCA sem supra: critérios de alto risco para cateterismo em < 24 h?",
+   "IAMSSST confirmado, ST/T dinâmico, supra transitório ou GRACE > 140",
+   "Caiu de classe I para IIa na ESC 2023",
+   "ESC 2023 SCA"
+  ],
+  [
+   "R3",
+   "Pré-tratar com P2Y12 se o cateterismo será em < 24 h?",
+   "Não de rotina",
+   "Só se considera (IIb) se o cateterismo passar de 24 h",
+   "ESC 2023 SCA"
+  ],
+  [
+   "R3",
+   "Prasugrel: dose e contraindicação?",
+   "60 mg → 10 mg/dia (5 mg se < 60 kg)",
+   "Contraindicado com AVC ou AIT prévio",
+   "ESC 2023, tabela 6"
+  ],
+  [
+   "R3",
+   "Prasugrel × ticagrelor na ICP?",
+   "Prasugrel preferível: 6,9 × 9,3% de óbito, IAM ou AVC em 1 ano",
+   "Sangramento sem diferença significativa (4,8 × 5,4%)",
+   "ISAR-REACT 5, NEJM 2019"
+  ],
+  [
+   "R3",
+   "Fondaparinux em quem vai à ICP?",
+   "Exige bolus de HNF na sala",
+   "Sozinho aumentou trombose de cateter (OASIS-5); evitar se ClCr < 20",
+   "ESC 2023; OASIS-5"
+  ],
+  [
+   "POCUS",
+   "Aorta abdominal: corte para aneurisma e como medir?",
+   "≥ 3 cm, de parede externa a parede externa, em corte transversal",
+   "Trombo mural faz a luz parecer normal; POCUS não exclui ruptura retroperitoneal",
+   "Metanálise POCUS AAA 2025"
+  ],
+  [
+   "ECG",
+   "FA larga, irregular, a 260/min, estável: tratamento?",
+   "Procainamida ou ibutilida IV; se instável, cardioversão sincronizada",
+   "Adenosina, verapamil, digoxina, betabloqueador e amiodarona IV podem precipitar FV",
+   "ACC/AHA/HRS 2015"
+  ],
+  [
+   "VM",
+   "FR 32 e VC 250 mL no TRE: índice FR/VC?",
+   "128: acima de 105, falha provável",
+   "Abaixo de 105 não garante extubação; VC sempre em litros",
+   "Yang e Tobin, NEJM 1991"
+  ]
+ ]
+}
