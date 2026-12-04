@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-04",
+ "numero": 25,
+ "tema": "Pacote fiscal de R$ 70 bi, dólar a R$ 5,69 e PIB em queda; rim no plantão",
+ "jornal": "https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-04/index.html#p8",
+ "cards": [
+  [
+   "TEMI",
+   "Critério KDIGO de LRA pela creatinina em 48 h?",
+   "Aumento ≥ 0,3 mg/dL em 48 h (ou ≥ 1,5 × o basal em 7 dias)",
+   "A creatinina atrasa 24–48 h; diurese < 0,5 mL/kg/h por 6 h também define",
+   "KDIGO 2012"
+  ],
+  [
+   "TEMI",
+   "FENa com paciente em uso de furosemida: confiável?",
+   "Não; use a FEUreia (< 35% sugere pré-renal)",
+   "Sonda obstruída é causa pós-renal esquecida na UTI",
+   "KDIGO 2012"
+  ],
+  [
+   "TEMI",
+   "Diálise precoce sem complicação reduz mortalidade?",
+   "Não: STARRT-AKI 43,9% × 43,7% em 90 dias",
+   "E aumentou a dependência de diálise: 10,4% × 6,0%",
+   "STARRT-AKI, NEJM 2020"
+  ],
+  [
+   "TEMI",
+   "Indicações de urgência de diálise (AEIOU)?",
+   "Acidose grave, eletrólito (K refratário), intoxicação dialisável, sobrecarga com hipoxemia, uremia",
+   "Ureia alta sem sintoma não é indicação isolada",
+   "KDIGO 2012"
+  ],
+  [
+   "TEMI",
+   "Dose de efluente na terapia contínua?",
+   "20–25 mL/kg/h entregue",
+   "Dose maior não salva: RENAL 44,7% nos dois braços",
+   "RENAL, NEJM 2009"
+  ],
+  [
+   "TEMI",
+   "Teste de estresse com furosemida: corte?",
+   "1 mg/kg IV; diurese < 200 mL em 2 h sugere progressão ao estágio 3",
+   "Se já usava diurético, 1,5 mg/kg",
+   "Chawla, Crit Care 2013"
+  ],
+  [
+   "R3",
+   "Definição de DRC?",
+   "TFG < 60 ou marcador de lesão (albuminúria ≥ 30 mg/g) por > 3 meses",
+   "Exame isolado não define DRC",
+   "KDIGO 2024"
+  ],
+  [
+   "R3",
+   "Creatinina subiu 20% após iniciar losartana: suspender?",
+   "Não; aumento de até 30% é esperado",
+   "Nunca IECA + BRA juntos",
+   "KDIGO 2024"
+  ],
+  [
+   "R3",
+   "iSGLT2 na DRC: a partir de que TFG pode iniciar?",
+   "TFG ≥ 20",
+   "A queda inicial da TFG é hemodinâmica, não motivo para parar",
+   "KDIGO 2024"
+  ],
+  [
+   "R3",
+   "Metformina com TFG de 25?",
+   "Suspender (< 30); reduzir dose entre 30 e 44",
+   "TFG 45 ou mais: dose habitual",
+   "KDIGO 2024"
+  ],
+  [
+   "POCUS",
+   "VExUS grau 3?",
+   "VCI ≥ 2 cm com dois ou mais padrões Doppler graves",
+   "VCI larga sozinha não prova congestão",
+   "Beaubien-Souligny 2020"
+  ],
+  [
+   "POCUS",
+   "Pulsatilidade da veia porta grave?",
+   "≥ 50%",
+   "Normal < 30%; leve 30–49%",
+   "Beaubien-Souligny 2020"
+  ],
+  [
+   "ECG",
+   "QT longo à custa do segmento ST, com T normal?",
+   "Hipocalcemia",
+   "Na hipocalemia surge onda U",
+   "Manual MSD"
+  ],
+  [
+   "VM",
+   "Ventilação alveolar: fórmula?",
+   "(VC − espaço morto) × FR",
+   "VC baixo com FR alta rende menos ventilação alveolar",
+   "West, Respiratory Physiology"
+  ]
+ ]
+}
