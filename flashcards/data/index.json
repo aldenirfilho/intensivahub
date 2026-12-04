@@ -1,6 +1,6 @@
 {
  "formato": "codice360x-index-v2",
- "versao": "4.26.6",
+ "versao": "4.26.7",
  "colecoes": [
   {
    "id": "ouro",
@@ -79,7 +79,7 @@
    "nome": "Jornal 360 · Pílulas do Dia",
    "icone": "📰",
    "descricao": "Um baralho por edição do Jornal Diário 360 com os conceitos das Pílulas do Dia (TEMI, R3, POCUS, ECG e VM), fontes citadas e link para a edição completa no celular.",
-   "cards": 196
+   "cards": 210
   }
  ],
  "decks": [
@@ -4226,6 +4226,20 @@
   },
   {
    "colecao": "j360",
+   "arquivo": "data/decks/j360-2026-12-04.json",
+   "tema": "04/12/2026 · nº 025 · Pacote fiscal de R$ 70 bi, dólar a R$ 5,69 e PIB em queda; rim no plantão",
+   "cards": 14,
+   "subtemas": [
+    "🏆 TEMI",
+    "🔊 POCUS",
+    "🩺 R3",
+    "🫀 ECG",
+    "🫁 VM"
+   ],
+   "pacote": "pack-9-j360"
+  },
+  {
+   "colecao": "j360",
    "arquivo": "data/decks/j360-2026-12-02.json",
    "tema": "02/12/2026 · nº 024 · Quarta de PIB e de rodada final: IBGE divulga o 3º trimestre com prévias negativas, Alckmin confirmado na futura Segurança Pública, HIV/aids em tripla queda e dez jogos decidem a Série B; nas Pílulas, PCR intra-hospitalar e SCA sem supra",
    "cards": 14,
@@ -4554,11 +4568,11 @@
    "gz": "data/packs/pack-9-j360.gz.txt",
    "enc": "b64",
    "json": "data/packs/pack-9-j360.json",
-   "sha": "505ba92c4a02d404",
-   "decks": 14,
-   "cards": 196,
-   "bytes": 141797,
-   "gzbytes": 32276
+   "sha": "52d8d45133db6792",
+   "decks": 15,
+   "cards": 210,
+   "bytes": 150877,
+   "gzbytes": 33868
   }
  ]
 }
