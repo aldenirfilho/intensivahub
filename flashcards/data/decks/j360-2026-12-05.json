@@ -1,0 +1,174 @@
+{
+"formato": "codice360x-v1",
+"baralho": "📰 Jornal 360 · Pílulas do Dia::05/12/2026 · nº 026 · Sábado de espera: ajuste fiscal adiado para segunda, Bolsa −3,56% na semana e dólar a R$ 5,70; Justiça manda Sobral repassar R$ 2,57 mi do SUS à Santa Casa; Vila Real na final da Fares Lopes; nas Pílulas, estado de mal epiléptico e reconciliação medicamentosa",
+"cards": [
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🏆 TEMI</div>Crise tônico-clônica de 6 minutos: já é estado de mal?",
+"verso": "Sim: pela ILAE 2015, t1 = 5 min (t2, risco de lesão duradoura, = 30 min).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Esperar 30 min (definição antiga) atrasa o tratamento.",
+"fonte": "Trinka E et al., Epilepsia 2015 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🏆 TEMI</div>Estado de mal sem acesso venoso: qual benzodiazepínico e dose no adulto &gt; 40 kg?",
+"verso": "Midazolam IM 10 mg, dose única (AES 2016).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "No RAMPART, IM foi pelo menos tão bom quanto lorazepam IV (73,4 × 63,4%).",
+"fonte": "Glauser T et al., Epilepsy Curr 2016; Silbergleit R et al., NEJM 2012 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🏆 TEMI</div>Qual droga de 2ª linha venceu no ESETT?",
+"verso": "Nenhuma: levetiracetam 47%, fosfenitoína 45%, valproato 46%.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "10% dos pacientes tinham crise psicogênica.",
+"fonte": "Kapur J et al., NEJM 2019 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🏆 TEMI</div>Crise motora parou, mas o paciente não acorda em 30 min: próximo passo?",
+"verso": "EEG (de preferência contínuo): pode haver estado de mal não convulsivo.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Após controle clínico, 48% tinham crise elétrica e &gt; 14% estado de mal não convulsivo.",
+"fonte": "DeLorenzo RJ et al., Epilepsia 1998 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"TEMI"
+]
+},
+{
+"subtema": "🏆 TEMI",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🏆 TEMI</div>Benzodiazepínico no estado de mal: qual o erro mais comum?",
+"verso": "Subdose: 1ª dose abaixo do recomendado em 76% (midazolam) e 81% (lorazepam).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Doses fracionadas pequenas atrasam a 2ª linha.",
+"fonte": "Sathe AG et al., Epilepsia 2021 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"TEMI"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🩺 R3</div>Qual o erro mais comum de medicação na admissão hospitalar?",
+"verso": "Omissão de remédio de uso contínuo (46,4% das discrepâncias não intencionais).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "53,6% dos pacientes com ≥ 4 remédios tinham ao menos 1 discrepância.",
+"fonte": "Cornish PL et al., Arch Intern Med 2005 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🩺 R3</div>Quantas fontes, no mínimo, para a melhor história de medicamentos?",
+"verso": "Entrevista + ao menos mais uma (sacola, receitas, farmácia, família).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Copiar a &#x27;lista do sistema&#x27; ou a internação anterior não é reconciliar.",
+"fonte": "OMS, High 5s (reconciliação nas transições) · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🩺 R3</div>Paciente com valproato recebe meropeném: o que acontece?",
+"verso": "O nível de valproato cai muito (74–89%) já em 24 h; risco de crises.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Aumentar a dose de valproato não resolve: evite a combinação.",
+"fonte": "Park MK et al., Ther Drug Monit 2012; Huang CR et al., Kaohsiung J Med Sci 2017 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🩺 R3</div>Passar pela UTI muda o risco de abandonar remédio crônico após a alta?",
+"verso": "Sim: antiagregante/anticoagulante não renovado em 22,8% (UTI) × 11,8% (controles); OR ajustado 2,31.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "O suspenso &#x27;por enquanto&#x27; na UTI é o que mais fica sem voltar.",
+"fonte": "Bell CM et al., JAMA 2011 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"R3"
+]
+},
+{
+"subtema": "🩺 R3",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🩺 R3</div>Reconciliação liderada por farmacêutico reduz o quê?",
+"verso": "Revisitas por evento adverso a medicamento (−67%), idas ao PS (−28%) e reinternações (−19%).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Não reduziu mortalidade.",
+"fonte": "Mekonnen AB et al., BMJ Open 2016 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"R3"
+]
+},
+{
+"subtema": "🔊 POCUS",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🔊 POCUS</div>Duas interfaces brilhantes no pescoço logo após a intubação: o que significa?",
+"verso": "Tubo no esôfago: sinal do duplo trilho.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Capnografia com onda contínua continua sendo o padrão de confirmação.",
+"fonte": "Chou EH et al., Resuscitation 2015; Sahu AK et al., J Emerg Med 2020 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"POCUS"
+]
+},
+{
+"subtema": "🔊 POCUS",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🔊 POCUS</div>Acurácia do ultrassom para confirmar o tubo traqueal?",
+"verso": "Sensibilidade 98,2% e especificidade 95,7% (30 estudos, 2.534 pacientes).<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Deslizamento só à direita sugere intubação seletiva.",
+"fonte": "Sahu AK et al., J Emerg Med 2020 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"POCUS"
+]
+},
+{
+"subtema": "🫀 ECG",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🫀 ECG</div>&#x27;TV&#x27; a 250/min no monitor, paciente conversando e oxímetro com pulso a 80: conduta?",
+"verso": "Artefato: examine, procure QRS estreitos marchando no traçado e repita o ECG; não chocar.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Tremor no braço direito suja DI, DII e aVR e poupa DIII.",
+"fonte": "Knight BP et al., NEJM 1999 · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"ECG"
+]
+},
+{
+"subtema": "🫁 VM",
+"frente": "<div style=\"font-size:12px;margin-bottom:6px;opacity:.85\">📰 Jornal 360 · 05/12/2026 · 🫁 VM</div>Intubado dessatura de repente: 1º passo e mnemônico?",
+"verso": "Desconectar e ventilar com bolsa a 100%; DOPE: deslocamento, obstrução, pneumotórax/paciente, equipamento.<div style=\"margin-top:8px;font-size:12px\"><a href=\"https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8\" target=\"_blank\" rel=\"noopener\">📱 Ler as Pílulas do dia</a></div>",
+"pegadinha": "Pico alto com platô normal = resistência (obstrução, mordida), não pneumotórax.",
+"fonte": "LITFL, post-intubation hypoxia; WikEM, DOPE · Pílulas do Dia, Jornal Diário 360 (05/12/2026)",
+"tags": [
+"J360",
+"J360_2026-12-05",
+"VM"
+]
+}
+]
+}
