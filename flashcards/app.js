@@ -6,7 +6,7 @@
    - Ponte copiar/colar junta o progresso entre o app do GitHub e a página do Claude.
    - Importa .apkg (Anki legado e 2.1.50+), JSON de qualquer IA e TXT/CSV. */
 "use strict";
-const APP_VERSION = "4.26.6";
+const APP_VERSION = "4.27.0";
 const DAY = 86400000, MIN = 60000;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -2539,7 +2539,7 @@ const HO = { sub: lsGet("hoSub") || "hoje", data: null, tr: "", tema: "", filt: 
 /* ---------------- Jornada: conquistas, ranking semanal e painéis ---------------- */
 const ACH_T = { medalha: "🏅 Medalhas", trofeu: "🏆 Troféus", titulo: "📜 Títulos", brasao: "🛡️ Brasões", honra: "🎖️ Honrarias" };
 const ACH_BONUS = { medalha: 20, trofeu: 40, titulo: 50, brasao: 80, honra: 150 };
-const XPSRC = { c: ["🎴 Flashcards", "#4dd4ff"], s: ["🧪 Simulados", "#ffc14d"], q: ["❓ Questões", "#5be38a"], r: ["📖 Leitura e comentários", "#b48cff"], m: ["💊 Micropartículas", "#ff8fb1"], n: ["🧠 Mnemônicos", "#7fd1b9"], h: ["🕊️ Honra", "#c9b6ff"], g: ["🧪 Gasometria", "#ff9d5c"], d: ["📆 Desafios", "#7fe0ff"], f: ["🎯 Confiança", "#ffd166"], o: ["⏳ Foco", "#9be7c4"], a: ["🏆 Conquistas", "#e8c56a"], e: ["📕 Cadernos", "#e8a87c"] };
+const XPSRC = { c: ["🎴 Flashcards", "#4dd4ff"], s: ["🧪 Simulados", "#ffc14d"], q: ["❓ Questões", "#5be38a"], r: ["📖 Leitura e comentários", "#b48cff"], m: ["💊 Micropartículas", "#ff8fb1"], n: ["🧠 Mnemônicos", "#7fd1b9"], h: ["🕊️ Honra", "#c9b6ff"], g: ["🧪 Gasometria", "#ff9d5c"], d: ["📆 Desafios", "#7fe0ff"], f: ["🎯 Confiança", "#ffd166"], o: ["⏳ Foco", "#9be7c4"], w: ["🌀 Espiral", "#3fd6e0"], a: ["🏆 Conquistas", "#e8c56a"], e: ["📕 Cadernos", "#e8a87c"] };
 const isoWeek = t => { const d = new Date(t); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d.getTime(); };
 /* ---------- 4.14.0: 📆 Desafios semanais (3 por semana, renovam na segunda-feira) ---------- */
 const WC = {
@@ -2645,6 +2645,7 @@ function jStats() {
     balDays: days.filter(([, l]) => Object.keys(l.xs || {}).filter(k => k !== "a").length >= 4).length, gota: days.filter(([, l]) => (l.nAns || 0) >= 10 && (l.nAns || 0) <= 40).length,
     explor: decks.size, cat, rA, rOk, rDays, rNew, rRev, rSrc: rSrc.size,
     gN: gv.filter(e => e && e.n).length, gP: gv.filter(e => e && e.p).length, gA: days.reduce((a, [, l]) => a + (l.gA || 0), 0), gqA: gq.length, gqAcc: gq.length ? gq.filter(x => x[0]).length / gq.length : 0, qiA: qi.length, qiAcc: qi.length ? qi.filter(x => x[0]).length / qi.length : 0, wcN: wcd.n, wcAll: wcd.all, cfN: cfs.n, cf5: cfs.top, cfLow: cfs.low,
+    spM: days.reduce((a, [, l]) => a + (l.spM || 0), 0), spC: days.reduce((a, [, l]) => a + (l.spC || 0), 0),   /* 🌀 Ciclo Espiral 360X (4.27.0) */
     foN: fos.n, foM: fos.min, foZ: fos.z25, foAvg: fos.l7 >= 7 ? Math.floor(fos.avg7) : 0, foDeg: fos.top, foRt: fos.rt, foRun: fos.maxRun,
     foAmb: fos.ss.filter(x => x.amb && x.cl).length, foN1: (n => Math.min(n.com ? n.com.n : 0, n.sem ? n.sem.n : 0))(AMB.n1()) };
 }
@@ -2709,6 +2710,10 @@ const ACH = { list: [],
     [[50, "medalha"], [250, "trofeu"], [1000, "brasao"], [3000, "honra"]].forEach(([n, t]) => A("cf5_" + n, t, "💎", `Domínio Pleno ${n.toLocaleString("pt-BR")}`, `Ter ${n.toLocaleString("pt-BR")} itens com confiança 💎 5 (domino)`, s => s.cf5, n, "des"));
     [[25, "medalha"], [100, "trofeu"]].forEach(([n, t]) => A("cfh" + n, t, "🦁", `Coragem de Admitir ${n}`, `Marcar com honestidade ${n} itens como 🔴 1 ou 🟠 2 — saber o que ainda não sabe é o 1º passo`, s => s.cfLow, n, "est"));
     /* ---------- 4.22.0: ⏳ Foco 360X ---------- */
+    /* ---------- 4.27.0: 🌀 Ciclo Espiral 360X ---------- */
+    [[1, "medalha", "🌀", "Primeira Volta"], [10, "trofeu", "🌪️", "Dez Voltas na Espiral"], [50, "brasao", "🐚", "Concha de Fibonacci"], [100, "honra", "🌌", "Galáxia Espiral"]]
+      .forEach(([n, t, ic, nm]) => A("spc" + n, t, ic, nm, `Completar ${n} ${n > 1 ? "ciclos" : "ciclo"} da 🌀 Espiral 360X`, s => s.spC, n, "ass"));
+    [[10, "medalha"], [50, "trofeu"], [200, "brasao"], [1000, "honra"]].forEach(([n, t]) => A("sph" + n, t, "⏱️", `Horas na Espiral ${n}`, `Somar ${n.toLocaleString("pt-BR")} horas cronometradas na 🌀 Espiral 360X`, s => Math.floor(s.spM / 60), n, "est"));
     A("fo1", "medalha", "⏳", "Primeira Âncora", "Concluir 1 bloco na aba ⏳ Foco", s => s.foN, 1, "est");
     [[60, "medalha", "🕐", "Hora Focada"], [300, "trofeu", "🗡️", "Cinco Horas de Lâmina"], [1500, "brasao", "🧘", "Monge do Foco"], [6000, "honra", "🦉", "Mestre da Atenção"]]
       .forEach(([n, t, ic, nm]) => A("fom" + n, t, ic, nm, `Somar ${n.toLocaleString("pt-BR")} minutos no tema em blocos de foco`, s => s.foM, n, "est"));
@@ -4297,6 +4302,20 @@ window.addEventListener("pageshow", () => { Cloud.pull(); Hub.sync(); });
 setInterval(() => { if (document.visibilityState === "visible") { Cloud.pull(); if (!Hub.busy) Hub.sync(); } }, 45000);
 $("#sync").addEventListener("click", () => { location.hash = "#ajustes"; });
 
+/* ---------- 🌀 Ciclo Espiral 360X (4.27.0): importa horas e XP da página espiral/ (mesmo navegador) ---------- */
+const ESP = { K: "codice_espiral_q",
+  imp() {
+    let q; try { q = JSON.parse(lsGet(this.K) || "[]"); } catch (e) { q = []; } if (!Array.isArray(q) || !q.length) return;
+    lsSet(this.K, "[]"); let xp = 0, min = 0, c = 0;
+    for (const e of q) {
+      if (!e || !/^\d{4}-\d{2}-\d{2}$/.test(e.d)) continue; const x = Math.max(0, Math.round(+e.xp || 0)), m = Math.max(0, Math.round(+e.min || 0));
+      const L = S.logs[e.d] = S.logs[e.d] || emptyLog(); L.xp = (L.xp || 0) + x; L.xs = L.xs || {}; L.xs.w = (L.xs.w || 0) + x;
+      if (m) { L.spM = (L.spM || 0) + m; L.spN = (L.spN || 0) + 1; } if (e.c) L.spC = (L.spC || 0) + 1; xp += x; min += m; c += e.c ? 1 : 0;
+    }
+    if (!xp && !min) return; saveLog(); xpBadge(); setTimeout(() => ACH.check(), 400); if (location.hash === "#jornada") JR.render();
+    toast(`🌀 <b>Espiral 360X:</b> +${xp.toLocaleString("pt-BR")} XP · ${(min / 60).toFixed(1).replace(".", ",")} h${c ? ` · ${c} ciclo${c > 1 ? "s" : ""} completo${c > 1 ? "s" : ""}` : ""} somados à 🏆 Jornada`, 5000);
+  } };
+
 (async function init() {
   try {
     await DB.open();
@@ -4318,5 +4337,6 @@ $("#sync").addEventListener("click", () => { location.hash = "#ajustes"; });
   Cloud.init();
   Hub.init();
   if (!Hub.on && !Hub.inClaude() && S.prog.size) setTimeout(() => toast("☁️ Seu progresso está <b>só neste aparelho</b> — toque no selo do topo e ative a sincronização em ⚙️ Ajustes.", 6000), 2500);
+  ESP.imp(); window.addEventListener("storage", e => { if (e.key === ESP.K) ESP.imp(); }); document.addEventListener("visibilitychange", () => { if (!document.hidden) ESP.imp(); });
   if (window.__selftest) window.__selftest();
 })();
