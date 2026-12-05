@@ -13,18 +13,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: códice tecno-medieval, sóbrio, de uso diário no plantão
-   IDEA: um astrolábio/relógio de torre — a espiral é o mecanismo do ciclo
-   PICTURE: espiral de 12 nós com o timer no centro
+/* VOICE: códice tecno-medieval, sóbrio, de uso diário entre plantões
+   IDEA: astrolábio / relógio de torre — a espiral é o mecanismo do ciclo
+   PICTURE: espiral de 13 nós com o timer no centro
    COLOUR+TYPE: obsidiana, ouro, ciano · Cinzel + Inter
-   LAYOUT: coluna única de celular: espiral, item atual, controles, checklist */
-:root{color-scheme:dark;--bg:#0d0f14;--card:#151922;--line:#262c38;--ink:#ece6d6;--mute:#9a9483;--gold:#d4af37;--gold2:#8a6d1c;--cy:#3fd6e0;--red:#ff5d5d}
+   LAYOUT: coluna de celular: espiral, item atual, controles, checklist, histórico, ajustes */
+:root{color-scheme:dark;--bg:#0d0f14;--card:#151922;--line:#262c38;--ink:#ece6d6;--mute:#9a9483;--gold:#d4af37;--gold2:#8a6d1c;--cy:#3fd6e0;--red:#ff5d5d;--grn:#5be38a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:radial-gradient(120% 70% at 50% 0,#1a1f2b 0,var(--bg) 60%);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-h1,h2,.cz{font-family:Cinzel,Georgia,serif;letter-spacing:.02em}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:.02em}
+h2{font-size:18px;color:var(--gold);margin:26px 0 8px}
 .wrap{max-width:560px;margin:0 auto;padding:16px 14px 40px}
-button{font:600 16px Inter,sans-serif;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer}
-button:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+button,.btn{font:600 16px Inter,sans-serif;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:6px}
+button:focus-visible,.btn:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+button:disabled{opacity:.4;cursor:not-allowed}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.note{font-size:14px;color:var(--mute)}.note b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -35,174 +39,274 @@ button:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
 .top h1{font-size:22px;margin:0;color:var(--gold)}
 .badge{border:1px solid var(--gold2);border-radius:999px;padding:6px 12px;font-weight:700;color:var(--gold);white-space:nowrap;font-size:14px}
+.plant{display:none;margin:8px 0;padding:12px;border-radius:12px;border:1px solid var(--grn);background:rgba(91,227,138,.08);font-size:15px}
+body.pl .plant{display:block}
 </style>
 <header class="top">
   <h1>🌀 Ciclo Espiral 360X</h1>
   <span class="badge" id="badge">🏆 Ciclo 1</span>
 </header>
+<div class="plant" id="plantBox">🩺 <b>Modo Plantão ativo</b> — o ciclo está congelado e a sequência de dias continua valendo. Bom plantão! <span id="plantSince"></span></div>
 
 <style>
 .fig{position:relative;width:100%;aspect-ratio:1/1;max-width:440px;margin:0 auto}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .node{cursor:pointer}
-.pulse{animation:pl 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes pl{50%{opacity:.35}}
+.pulse{animation:pl 1.6s ease-in-out infinite}
+@keyframes pl{50%{opacity:.3}}
 .now{text-align:center;margin:4px 0 10px}
 .now .lbl{font-size:13px;color:var(--mute)}
-.now .it{font-family:Cinzel,serif;font-size:clamp(24px,7vw,32px);line-height:1.1;color:var(--ink)}
+.now .it{font-family:Cinzel,serif;font-size:clamp(24px,7vw,32px);line-height:1.1}
 body.ring{animation:fl .5s steps(2) infinite}
 @keyframes fl{50%{background:#3a0f12}}
 </style>
 <section class="fig" aria-label="Espiral do ciclo"><svg id="sp" viewBox="0 0 400 400" role="img"></svg></section>
-<div class="now"><div class="lbl" id="pos">Item 1 de 12</div><div class="it" id="cur">📘 Estudo TEMI</div></div>
+<div class="now"><div class="lbl" id="pos">Item 1 de 13</div><div class="it" id="cur">📘 Estudo TEMI</div></div>
 
 <style>
 .ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .ctl .go{grid-column:1/-1;background:linear-gradient(180deg,#e2c25a,var(--gold));color:#1a1408;border:0;font-size:19px;min-height:58px}
 .ctl .go.on{background:linear-gradient(180deg,#5de6ee,var(--cy))}
 #stop{display:none;grid-column:1/-1;background:var(--red);border:0;color:#fff;font-size:19px;min-height:58px}
-body.ring #stop{display:block}
-.alert{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;border:1px solid var(--red);color:#ffd0d0;font-size:14px}
+body.ring #stop{display:flex}
+#plantBtn.on{border-color:var(--grn);color:var(--grn)}
+.alert{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;border:1px solid var(--gold2);color:#f3e3b0;font-size:14px}
 </style>
 <div class="ctl">
   <button class="go" id="go">▶️ Iniciar 1 hora</button>
   <button id="stop">🔕 Parar alarme</button>
-  <button id="done">✅ Concluir item</button>
+  <button id="done">✅ Concluir bloco</button>
   <button id="skip">⏭️ Pular item</button>
   <button id="rst">↺ Zerar timer</button>
+  <button id="plantBtn">🩺 Modo Plantão</button>
+  <a class="btn" id="scBtn" href="shortcuts://run-shortcut?name=Espiral%20360X">⏰ Alarme iOS</a>
   <button id="wake">💡 Tela acesa</button>
 </div>
 <div class="alert" id="msg"></div>
 
 <style>
-h2{font-size:18px;color:var(--gold);margin:26px 0 8px}
-.list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.list{list-style:none;margin:0;padding:0;overflow:hidden}
 .list li{display:flex;align-items:center;gap:10px;padding:0 10px 0 4px;border-top:1px solid var(--line);min-height:54px}
 .list li:first-child{border-top:0}
 .list li.cur{background:linear-gradient(90deg,rgba(63,214,224,.14),transparent)}
 .list li.ok .nm{color:var(--mute);text-decoration:line-through}
-.ck{width:44px;height:44px;min-height:44px;padding:0;border-radius:10px;font-size:20px;flex:none;background:transparent;border:1px solid var(--line)}
+.ck{width:44px;height:44px;min-height:44px;padding:0;border-radius:10px;font-size:15px;flex:none;background:transparent}
 li.ok .ck{background:var(--gold);border-color:var(--gold);color:#1a1408}
+li.part .ck{border-color:var(--gold);color:var(--gold)}
 .nm{flex:1;cursor:pointer;padding:12px 0}
 .tag{font-size:12px;color:var(--cy);border:1px solid var(--cy);border-radius:999px;padding:2px 8px;white-space:nowrap}
 </style>
 <h2>📜 Checklist em espiral</h2>
-<ul class="list" id="list"></ul>
+<ul class="list card" id="list"></ul>
 
 <style>
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
-.st b{display:block;font-family:Cinzel,serif;font-size:clamp(22px,7vw,30px);color:var(--gold);line-height:1.1}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.st{padding:12px;text-align:center}
+.st b{display:block;font-family:Cinzel,serif;font-size:clamp(22px,7vw,30px);color:var(--gold);line-height:1.1;white-space:nowrap}
 .st span{font-size:13px;color:var(--mute)}
 </style>
 <h2>🏛️ Contador geral</h2>
 <div class="stats">
-  <div class="st"><b id="sC">0</b><span>ciclos completos</span></div>
-  <div class="st"><b id="sI">0</b><span>itens concluídos</span></div>
-  <div class="st"><b id="sH">0h</b><span>horas cronometradas</span></div>
+  <div class="st card"><b id="sC">0</b><span>ciclos completos</span></div>
+  <div class="st card"><b id="sI">0</b><span>blocos concluídos</span></div>
+  <div class="st card"><b id="sH">0h</b><span>horas cronometradas</span></div>
+  <div class="st card"><b id="sS">0</b><span>dias seguidos 🔥 (plantão conta)</span></div>
 </div>
 
 <style>
-.opt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:10px}
+.wk{padding:14px}
+.bars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:end;height:150px;margin-top:6px}
+.bar{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}
+.bar i{display:block;width:70%;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--cy),#1d7f86);min-height:2px}
+.bar.td i{background:linear-gradient(180deg,#f0d46a,var(--gold))}
+.bar small{font-size:12px;color:var(--mute);white-space:nowrap}
+.bar em{font-style:normal;font-size:12px;color:var(--ink);white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 10px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+thead th{border-top:0;color:var(--mute);font-weight:600;font-size:13px}
+.hbar{height:6px;border-radius:3px;background:var(--gold);margin-top:4px}
+</style>
+<h2>📊 Histórico</h2>
+<div class="card wk">
+  <div class="note">Horas por dia · últimos 7 dias</div>
+  <div class="bars" id="bars"></div>
+</div>
+<div class="card" style="margin-top:8px;overflow:hidden">
+  <table><thead><tr><th>Item</th><th>7 dias</th><th>Total</th></tr></thead><tbody id="hist"></tbody></table>
+</div>
+
+<style>
+.opt{padding:12px;display:grid;gap:10px}
 .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 select{font:16px Inter,sans-serif;min-height:44px;border-radius:10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:0 10px}
 .danger{border-color:var(--red);color:#ffbcbc}
-.note{font-size:14px;color:var(--mute)}
-.note b{color:var(--ink)}
-#cfm{display:none;gap:8px}
+.wt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center}
+.stp{display:flex;align-items:center;gap:6px}
+.stp button{width:44px;min-height:44px;padding:0;font-size:20px}
+.stp b{width:28px;text-align:center;font-size:18px;color:var(--gold)}
+#cfm{display:none}
+details{padding:12px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+ol{padding-left:20px;margin:8px 0}
+.sw{width:52px;min-height:32px;border-radius:999px;padding:0;position:relative}
+.sw::after{content:"";position:absolute;top:4px;left:4px;width:22px;height:22px;border-radius:50%;background:var(--mute);transition:left .2s}
+.sw.on{background:var(--gold2);border-color:var(--gold)}.sw.on::after{left:24px;background:var(--gold)}
 </style>
+<h2>🎯 Pesos por ciclo</h2>
+<div class="card opt">
+  <div class="note">Quantos blocos de 1 hora cada item recebe por ciclo. Blocos repetidos voltam mais adiante na espiral (estudo intercalado).</div>
+  <div class="wt" id="wts"></div>
+</div>
+
+<h2>⏰ Alarme com o iPhone bloqueado</h2>
+<details class="card" id="scHelp">
+  <summary>Configurar o Atalho uma vez (2 min)</summary>
+  <ol class="note">
+    <li>Abra o app <b>Atalhos</b> › toque em <b>+</b>.</li>
+    <li>Adicione a ação <b>Iniciar Timer</b> e ajuste para <b>60 minutos</b>.</li>
+    <li>Renomeie o atalho para exatamente <b>Espiral 360X</b>.</li>
+    <li>Opcional: adicione a ação <b>Abrir URLs</b> com o endereço desta página, para voltar para cá sozinho.</li>
+    <li>Pronto: o botão <b>⏰ Alarme iOS</b> (ou a opção abaixo) dispara o timer do app Relógio, que toca mesmo com a tela bloqueada.</li>
+  </ol>
+  <div class="row"><span>Abrir o Atalho ao tocar em Iniciar</span><button class="sw" id="scAuto" aria-label="Abrir o Atalho ao iniciar"></button></div>
+</details>
+
 <h2>⚙️ Ajustes</h2>
-<div class="opt">
-  <div class="row"><label for="dur">⏱️ Duração por item</label>
+<div class="card opt">
+  <div class="row"><label for="dur">⏱️ Duração do bloco</label>
     <select id="dur"><option value="60">60 min</option><option value="45">45 min</option><option value="30">30 min</option><option value="1">1 min (teste)</option></select></div>
   <div class="row"><span>🔔 Som do alarme</span><button id="test">Testar alarme</button></div>
-  <div class="row"><span>🔄 Reiniciar tudo (ciclos e contadores)</span><button class="danger" id="wipe">Reiniciar</button></div>
+  <div class="row"><span>⚜️ XP e horas enviados ao Códice</span><b id="xpOut" style="color:var(--gold)">0 XP</b></div>
+  <div class="row"><span>🔄 Reiniciar tudo (ciclos, histórico e pesos)</span><button class="danger" id="wipe">Reiniciar</button></div>
   <div class="row" id="cfm"><span>Apagar todo o histórico?</span><span><button class="danger" id="yes">Sim, apagar</button> <button id="no">Cancelar</button></span></div>
 </div>
-<p class="note">📱 <b>No iPhone:</b> o alarme toca com esta página aberta e a tela ligada. Toque em <b>Iniciar</b> pelo menos uma vez (o iOS só libera som após um toque), deixe o volume alto e o modo silencioso desligado, e use <b>💡 Tela acesa</b> — se não funcionar aqui, ajuste Ajustes › Tela e Brilho › Bloqueio Automático › Nunca. O tempo continua contando mesmo se você sair; ao voltar, o item vencido é concluído. O progresso fica salvo neste navegador.</p>
+<p class="note">📱 <b>No iPhone:</b> sem o Atalho, o alarme desta página só toca com ela aberta e a tela ligada. Toque em <b>Iniciar</b> uma vez (o iOS só libera som após um toque), volume alto e modo silencioso desligado. O tempo continua contando se você sair; ao voltar, o bloco vencido é concluído.</p>
+<p class="note">⚜️ <b>Códice:</b> cada bloco vale <b>1 XP por minuto</b> e cada ciclo completo <b>+100 XP</b>. Eles entram na 🏆 Jornada e no XP do Códice quando você abre o Códice neste mesmo navegador.</p>
 
 <style>
 footer{margin-top:28px;text-align:center;font-family:Cinzel,serif;font-size:13px;color:var(--gold2);letter-spacing:.06em}
+.back{display:block;text-align:center;margin-top:22px;color:var(--cy);font-weight:600}
 </style>
-<p style="text-align:center;margin-top:22px"><a href="../" style="color:var(--cy);font-weight:600">⬅️ Voltar ao Códice 360X</a></p>
+<a class="back" href="../">⬅️ Voltar ao Códice 360X</a>
 <footer>⚜️ ALDENIR ROCHA DE OLIVEIRA FILHO · PROJETO 360X ⚜️</footer>
 </div>
 
 <script>
 {
-const ITEMS=[["📘","Estudo TEMI"],["🩺","Estudo R3"],["🧪","Estudo X"],["🎬","Filme"],["🎮","Video game"],["🗂️","Organização"],["🏋️","Treino"],["📐","Maçonaria"],["✝️","Religião"],["🫁","Estudo VM"],["🔊","Estudo POCUS"],["📖","Leitura paradidática"]];
-const N=ITEMS.length,K="espiral360x_v1",$=id=>document.getElementById(id);
-const fresh=()=>({done:Array(N).fill(false),cur:0,cycles:0,total:0,sec:0,dur:60,run:false,end:0,rem:3600});
-let S;try{S=Object.assign(fresh(),JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){S=fresh()}
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const ITEMS=[["temi","📘","Estudo TEMI"],["r3","🩺","Estudo R3"],["x","🧪","Estudo X"],["filme","🎬","Filme"],["game","🎮","Video game"],["org","🗂️","Organização"],["treino","🏋️","Treino"],["mac","📐","Maçonaria"],["rel","✝️","Religião"],["vm","🫁","Estudo VM"],["pocus","🔊","Estudo POCUS"],["para","📖","Leitura paradidática"],["jornal","📰","Jornal Diário 360"]];
+const N=ITEMS.length,IDS=ITEMS.map(x=>x[0]),BY=Object.fromEntries(ITEMS.map(x=>[x[0],x])),K="espiral360x_v2",Q="codice_espiral_q",$=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0"),dk=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+const fresh=()=>({w:{},cnt:{},cur:"temi",cycles:0,total:0,sec:0,dur:60,run:false,end:0,rem:3600,log:[],plant:{on:false,since:0,days:[]},sc:false,xp:0});
+const lsG=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsS=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+let S;try{S=Object.assign(fresh(),JSON.parse(lsG(K)||"null")||{})}catch(e){S=fresh()}
+/* migração da versão 1 (12 itens) */
+if(!lsG(K)){try{const o=JSON.parse(lsG("espiral360x_v1")||"null");if(o){S.cycles=o.cycles||0;S.total=o.total||0;S.sec=o.sec||0;S.dur=o.dur||60;(o.done||[]).forEach((d,i)=>{if(d&&IDS[i])S.cnt[IDS[i]]=1});S.cur=IDS[o.cur]||"temi";S.rem=S.dur*60}}catch(e){}}
+if(!BY[S.cur])S.cur="temi";
+const save=()=>lsS(K,JSON.stringify(S));
 let ac,ringT=null,wl=null;
 
+const need=id=>S.w[id]||1,cnt=id=>S.cnt[id]||0,isDone=id=>cnt(id)>=need(id),allDone=()=>IDS.every(isDone);
+const nextOpen=id=>{const i=IDS.indexOf(id);for(let k=1;k<=N;k++){const j=IDS[(i+k)%N];if(!isDone(j))return j}return IDS[0]};
+
+/* som */
 const unlock=()=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}};
 const tone=(f,t0,d)=>{const o=ac.createOscillator(),g=ac.createGain();o.type="square";o.frequency.value=f;g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.25,t0+.02);g.gain.linearRampToValueAtTime(0,t0+d);o.connect(g);g.connect(ac.destination);o.start(t0);o.stop(t0+d+.05)};
 const burst=()=>{if(!ac)return;const t=ac.currentTime;[0,.25,.5].forEach(x=>tone(988,t+x,.18));tone(1318,t+.8,.3)};
-const ring=()=>{document.body.classList.add("ring");burst();clearInterval(ringT);ringT=setInterval(burst,1600);try{navigator.vibrate&&navigator.vibrate([400,200,400])}catch(e){}};
+const ring=()=>{document.body.classList.add("ring");burst();clearInterval(ringT);ringT=setInterval(burst,1600)};
 const stopRing=()=>{document.body.classList.remove("ring");clearInterval(ringT);ringT=null};
 const msg=t=>{const m=$("msg");m.textContent=t;m.style.display=t?"block":"none"};
 
-const nextOpen=from=>{for(let k=1;k<=N;k++){const i=(from+k)%N;if(!S.done[i])return i}return 0};
-function complete(i,secs){
-  if(!S.done[i]){S.done[i]=true;S.total++}
-  S.sec+=secs||0;
-  if(S.done.every(Boolean)){S.cycles++;S.done=Array(N).fill(false);S.cur=0;msg("🏆 Ciclo "+S.cycles+" completo! A espiral recomeça do zero.")}
-  else S.cur=nextOpen(i);
-  S.run=false;S.rem=S.dur*60;save();render();
-}
-function finish(){const i=S.cur;ring();msg("⏰ 1 hora concluída: "+ITEMS[i][1]+". Próximo: "+(S.done.filter(Boolean).length===N-1&&!S.done[i]?"novo ciclo":ITEMS[nextOpen(i)][1]));complete(i,S.dur*60)}
+/* fila de XP para o Códice (mesmo navegador) */
+function sendXP(min,xp,id,c){if(!xp)return;let q=[];try{q=JSON.parse(lsG(Q)||"[]")}catch(e){}q.push({k:Date.now()+"-"+Math.random().toString(36).slice(2,6),d:dk(),min,xp,it:id,c:c?1:0});lsS(Q,JSON.stringify(q.slice(-500)));S.xp+=xp}
 
-const fmt=s=>{s=Math.ceil(s);const m=Math.floor(s/60),x=s%60;return String(m).padStart(2,"0")+":"+String(x).padStart(2,"0")};
+function complete(id,secs){
+  const min=Math.round((secs||0)/60);
+  if(min>0){S.log.push([Date.now(),id,min]);S.log=S.log.slice(-3000);S.sec+=min*60;sendXP(min,min,id,0)}
+  if(!isDone(id))S.cnt[id]=cnt(id)+1;S.total++;
+  const side=id!==S.cur;
+  if(allDone()){S.cycles++;S.cnt={};S.cur=IDS[0];sendXP(0,100,"ciclo",1);msg("🏆 Ciclo "+S.cycles+" completo! +100 XP. A espiral recomeça do zero.");S.run=false;S.rem=S.dur*60}
+  else if(!side){S.cur=nextOpen(id);S.run=false;S.rem=S.dur*60}
+  save();render();
+}
+function finish(){const id=S.cur;ring();msg("");complete(id,S.dur*60);if(!$("msg").textContent)msg("⏰ Bloco concluído: "+BY[id][2]+". Próximo: "+BY[S.cur][1]+" "+BY[S.cur][2])}
+
+const fmt=s=>{s=Math.ceil(s);return pad(Math.floor(s/60))+":"+pad(s%60)};
 const remain=()=>S.run?Math.max(0,(S.end-Date.now())/1000):S.rem;
 
 /* espiral */
-const cx=200,cy=200,R=t=>66+10.2*t,P=t=>[cx+R(t)*Math.cos(t-Math.PI/2),cy+R(t)*Math.sin(t-Math.PI/2)];
-const T0=.3,STEP=.98,th=i=>T0+.5+i*STEP;
-const path=(a,b)=>{let d="";for(let t=a;t<=b+1e-6;t+=.04){const[p,q]=P(t);d+=(d?"L":"M")+p.toFixed(1)+" "+q.toFixed(1)}return d};
+const cx=200,cy=200,STEP=11.2/N,R=t=>64+10.4*t,P=t=>[cx+R(t)*Math.cos(t-Math.PI/2),cy+R(t)*Math.sin(t-Math.PI/2)];
+const T0=.3,th=i=>T0+.5+i*STEP;
+const path=(a,b)=>{let d="";for(let t=a;t<=b+1e-6;t+=.04){const[p,q]=P(t);d+=(d?"L":"M")+p.toFixed(1)+" "+q.toFixed(1)}return d||"M0 0"};
 function drawSpiral(){
-  const r=remain(),frac=1-r/(S.dur*60),done=S.done.filter(Boolean).length;
+  const r=remain(),frac=Math.min(1,Math.max(0,1-r/(S.dur*60))),ci=IDS.indexOf(S.cur),nd=IDS.filter(isDone).length;
   let h=`<defs><radialGradient id="gl"><stop offset="0" stop-color="#d4af37" stop-opacity=".18"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/></radialGradient></defs>
   <circle cx="200" cy="200" r="70" fill="url(#gl)"/>
-  <path d="${path(T0,th(N-1)+.5)}" fill="none" stroke="#262c38" stroke-width="10" stroke-linecap="round"/>
-  <path d="${path(T0,th(S.cur)+(-STEP/2)+STEP*frac)}" fill="none" stroke="#3fd6e0" stroke-width="4" stroke-linecap="round" opacity=".8"/>`;
-  ITEMS.forEach((it,i)=>{const[x,y]=P(th(i)),ok=S.done[i],c=i===S.cur;
-    h+=`<g class="node" data-i="${i}"><circle cx="${x}" cy="${y}" r="17" fill="${ok?"#d4af37":"#151922"}" stroke="${c?"#3fd6e0":ok?"#d4af37":"#3a4252"}" stroke-width="${c?3:1.5}"/>${c?`<circle class="pulse" cx="${x}" cy="${y}" r="23" fill="none" stroke="#3fd6e0" stroke-width="2"/>`:""}<text x="${x}" y="${y+6}" text-anchor="middle" font-size="16">${ok?"✔️":it[0]}</text></g>`});
-  h+=`<text x="200" y="196" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="40" fill="${S.run?"#3fd6e0":"#ece6d6"}">${fmt(r)}</text>
-  <text x="200" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#9a9483">${done}/${N} · ciclo ${S.cycles+1}</text>`;
+  <path d="${path(T0,th(N-1)+.45)}" fill="none" stroke="#262c38" stroke-width="10" stroke-linecap="round"/>
+  <path d="${path(T0,Math.max(T0+.05,th(ci)-STEP/2+STEP*frac))}" fill="none" stroke="#3fd6e0" stroke-width="4" stroke-linecap="round" opacity=".8"/>`;
+  ITEMS.forEach(([id,ic],i)=>{const[x,y]=P(th(i)),ok=isDone(id),pt=!ok&&cnt(id)>0,c=id===S.cur;
+    h+=`<g class="node" data-i="${id}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="16" fill="${ok?"#d4af37":"#151922"}" stroke="${c?"#3fd6e0":ok||pt?"#d4af37":"#3a4252"}" stroke-width="${c?3:pt?2.5:1.5}" ${pt?'stroke-dasharray="6 4"':""}/>${c?`<circle class="pulse" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22" fill="none" stroke="#3fd6e0" stroke-width="2"/>`:""}<text x="${x.toFixed(1)}" y="${(y+5.5).toFixed(1)}" text-anchor="middle" font-size="15">${ok?"✔️":ic}</text></g>`});
+  h+=`<text x="200" y="196" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="40" fill="${S.plant.on?"#5be38a":S.run?"#3fd6e0":"#ece6d6"}">${S.plant.on?"🩺":fmt(r)}</text>
+  <text x="200" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#9a9483">${nd}/${N} · ciclo ${S.cycles+1}</text>`;
   $("sp").innerHTML=h;
 }
+
+/* sequência de dias (estudo ou plantão) */
+function streak(){const on=new Set(S.log.map(e=>dk(e[0])).concat(S.plant.days));let d=new Date(),n=0;if(!on.has(dk(d)))d.setDate(d.getDate()-1);while(on.has(dk(d))){n++;d.setDate(d.getDate()-1)}return n}
+function markPlantDay(){if(S.plant.on&&!S.plant.days.includes(dk())){S.plant.days.push(dk());S.plant.days=S.plant.days.slice(-400);save()}}
+
+function renderHist(){
+  const days=[];for(let k=6;k>=0;k--){const d=new Date();d.setDate(d.getDate()-k);days.push(dk(d))}
+  const per={};days.forEach(d=>per[d]=0);const wk={},tot={};const lim=Date.now()-7*864e5;
+  S.log.forEach(([t,id,m])=>{const d=dk(t);if(d in per)per[d]+=m;tot[id]=(tot[id]||0)+m;if(t>=lim)wk[id]=(wk[id]||0)+m});
+  const mx=Math.max(60,...Object.values(per)),wd=["D","S","T","Q","Q","S","S"];
+  $("bars").innerHTML=days.map(d=>{const m=per[d],dt=new Date(d+"T12:00");return `<div class="bar${d===dk()?" td":""}"><em>${m?(m/60).toFixed(1).replace(".",",")+"h":""}</em><i style="height:${Math.round(100*m/mx)}%"></i><small>${wd[dt.getDay()]} ${dt.getDate()}</small></div>`}).join("");
+  const mt=Math.max(1,...Object.values(tot)),h=m=>m?(m/60).toFixed(1).replace(".",",")+"h":"–";
+  $("hist").innerHTML=ITEMS.map(([id,ic,nm])=>`<tr><td>${ic} ${nm}<div class="hbar" style="width:${Math.round(100*(tot[id]||0)/mt)}%"></div></td><td>${h(wk[id])}</td><td>${h(tot[id])}</td></tr>`).join("");
+}
 function render(){
+  document.body.classList.toggle("pl",S.plant.on);
   drawSpiral();
-  const it=ITEMS[S.cur];$("cur").textContent=it[0]+" "+it[1];$("pos").textContent="Item "+(S.cur+1)+" de "+N+(S.run?" · em andamento":"");
+  const it=BY[S.cur],ci=IDS.indexOf(S.cur);$("cur").textContent=it[1]+" "+it[2];
+  $("pos").textContent="Item "+(ci+1)+" de "+N+(need(S.cur)>1?" · bloco "+Math.min(cnt(S.cur)+1,need(S.cur))+" de "+need(S.cur):"")+(S.run?" · em andamento":"");
   $("badge").textContent="🏆 Ciclo "+(S.cycles+1);
   const g=$("go");g.classList.toggle("on",S.run);g.textContent=S.run?"⏸️ Pausar":(S.rem<S.dur*60?"▶️ Retomar":"▶️ Iniciar "+(S.dur===60?"1 hora":S.dur+" min"));
-  $("list").innerHTML=ITEMS.map((x,i)=>`<li class="${S.done[i]?"ok ":""}${i===S.cur?"cur":""}"><button class="ck" data-c="${i}" aria-label="Marcar ${x[1]}">${S.done[i]?"✓":""}</button><span class="nm" data-s="${i}">${x[0]} ${x[1]}</span>${i===S.cur?'<span class="tag">agora</span>':""}</li>`).join("");
-  $("sC").textContent=S.cycles;$("sI").textContent=S.total;$("sH").textContent=(S.sec/3600).toFixed(S.sec%3600?1:0).replace(".",",")+"h";
-  $("dur").value=String(S.dur);
+  ["go","done","skip","rst"].forEach(b=>$(b).disabled=S.plant.on);
+  $("plantBtn").classList.toggle("on",S.plant.on);$("plantBtn").textContent=S.plant.on?"🩺 Encerrar plantão":"🩺 Modo Plantão";
+  $("plantSince").textContent=S.plant.on?"(desde "+new Date(S.plant.since).toLocaleString("pt-BR",{weekday:"short",hour:"2-digit",minute:"2-digit"})+")":"";
+  $("list").innerHTML=ITEMS.map(([id,ic,nm])=>{const ok=isDone(id),pt=!ok&&cnt(id)>0,n=need(id);return `<li class="${ok?"ok ":pt?"part ":""}${id===S.cur?"cur":""}"><button class="ck" data-c="${id}" aria-label="Marcar ${nm}">${n>1?cnt(id)+"/"+n:ok?"✓":""}</button><span class="nm" data-s="${id}">${ic} ${nm}${n>1?" · ×"+n:""}</span>${id===S.cur?'<span class="tag">agora</span>':""}</li>`}).join("");
+  $("sC").textContent=S.cycles;$("sI").textContent=S.total;$("sH").textContent=(S.sec/3600).toFixed(S.sec%3600?1:0).replace(".",",")+"h";$("sS").textContent=streak();
+  $("wts").innerHTML=ITEMS.map(([id,ic,nm])=>`<span>${ic} ${nm}</span><span class="stp"><button data-w="${id}" data-d="-1" aria-label="Menos blocos de ${nm}">−</button><b>${need(id)}</b><button data-w="${id}" data-d="1" aria-label="Mais blocos de ${nm}">+</button></span>`).join("");
+  $("dur").value=String(S.dur);$("scAuto").classList.toggle("on",S.sc);$("xpOut").textContent=S.xp.toLocaleString("pt-BR")+" XP";
+  renderHist();
 }
-function setCur(i){if(S.run)return msg("⏸️ Pause o timer antes de trocar de item.");S.cur=i;S.rem=S.dur*60;msg("");save();render()}
+function setCur(id){if(S.plant.on)return;if(S.run)return msg("⏸️ Pause o timer antes de trocar de item.");S.cur=id;S.rem=S.dur*60;msg("");save();render()}
 
-$("go").onclick=()=>{unlock();stopRing();msg("");
-  if(S.run){S.rem=remain();S.run=false}else{S.end=Date.now()+S.rem*1000;S.run=true}save();render()};
-$("stop").onclick=()=>{stopRing()};
-$("done").onclick=()=>{unlock();const used=S.dur*60-remain();msg("");complete(S.cur,Math.max(0,used))};
+$("go").onclick=e=>{unlock();stopRing();msg("");
+  if(S.run){S.rem=remain();S.run=false;save();render();return}
+  S.end=Date.now()+S.rem*1000;S.run=true;save();render();
+  if(S.sc&&S.rem>=S.dur*60-1)location.href=$("scBtn").href};
+$("stop").onclick=stopRing;
+$("done").onclick=()=>{unlock();msg("");complete(S.cur,Math.max(0,S.dur*60-remain()))};
 $("skip").onclick=()=>{S.run=false;S.rem=S.dur*60;S.cur=nextOpen(S.cur);msg("");save();render()};
 $("rst").onclick=()=>{S.run=false;S.rem=S.dur*60;save();render()};
+$("plantBtn").onclick=()=>{if(S.plant.on){S.plant.on=false;msg("✅ Plantão encerrado. O ciclo continua de onde parou.")}else{if(S.run){S.rem=remain();S.run=false}stopRing();S.plant.on=true;S.plant.since=Date.now();msg("")}markPlantDay();save();render()};
 $("test").onclick=()=>{unlock();ring();setTimeout(stopRing,3500)};
 $("dur").onchange=e=>{S.dur=+e.target.value;if(!S.run)S.rem=S.dur*60;save();render()};
+$("scAuto").onclick=()=>{S.sc=!S.sc;save();render()};
+$("wts").onclick=e=>{const b=e.target.closest("[data-w]");if(!b)return;const id=b.dataset.w;S.w[id]=Math.max(1,Math.min(4,need(id)+ +b.dataset.d));if(S.w[id]===1)delete S.w[id];save();render()};
 $("wipe").onclick=()=>{$("cfm").style.display="flex"};
 $("no").onclick=()=>{$("cfm").style.display="none"};
-$("yes").onclick=()=>{const d=S.dur;S=fresh();S.dur=d;S.rem=d*60;$("cfm").style.display="none";stopRing();msg("");save();render()};
-$("wake").onclick=async()=>{try{if(wl){await wl.release();wl=null;$("wake").textContent="💡 Tela acesa";return}wl=await navigator.wakeLock.request("screen");$("wake").textContent="💡 Tela acesa: ON";wl.addEventListener("release",()=>{wl=null;$("wake").textContent="💡 Tela acesa"})}catch(e){msg("💡 Tela acesa não disponível aqui. No iPhone: Ajustes › Tela e Brilho › Bloqueio Automático › Nunca (durante o ciclo).")}};
-$("list").onclick=e=>{const c=e.target.closest("[data-c]"),s=e.target.closest("[data-s]");
-  if(c){const i=+c.dataset.c;if(S.done[i]){S.done[i]=false;S.total=Math.max(0,S.total-1);save();render()}else{if(i===S.cur&&S.run)return $("done").onclick();S.done[i]=true;S.total++;if(S.done.every(Boolean)){S.done[i]=false;S.total--;complete(i,0)}else{if(i===S.cur&&!S.run)S.cur=nextOpen(i);save();render()}}}
-  else if(s)setCur(+s.dataset.s)};
-$("sp").onclick=e=>{const n=e.target.closest(".node");if(n)setCur(+n.dataset.i)};
-setInterval(()=>{if(S.run){if(remain()<=0)finish();else drawSpiral()}},500);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S.run&&remain()<=0)finish()});
-if(S.run&&remain()<=0)finish();
+$("yes").onclick=()=>{const d=S.dur,x=S.xp;S=fresh();S.dur=d;S.rem=d*60;S.xp=x;$("cfm").style.display="none";stopRing();msg("");save();render()};
+$("wake").onclick=async()=>{try{if(wl){await wl.release();wl=null;$("wake").textContent="💡 Tela acesa";return}wl=await navigator.wakeLock.request("screen");$("wake").textContent="💡 Tela acesa: ON";wl.addEventListener("release",()=>{wl=null;$("wake").textContent="💡 Tela acesa"})}catch(e){msg("💡 Tela acesa não disponível aqui. No iPhone: Ajustes › Tela e Brilho › Bloqueio Automático › Nunca, ou use o ⏰ Alarme iOS.")}};
+$("list").onclick=e=>{if(S.plant.on)return;const c=e.target.closest("[data-c]"),s=e.target.closest("[data-s]");
+  if(c){const id=c.dataset.c;if(isDone(id)){S.total=Math.max(0,S.total-cnt(id));S.cnt[id]=0;save();render()}else if(id===S.cur&&S.run)$("done").onclick();else complete(id,0)}
+  else if(s)setCur(s.dataset.s)};
+$("sp").onclick=e=>{const n=e.target.closest(".node");if(n)setCur(n.dataset.i)};
+setInterval(()=>{if(S.run&&!S.plant.on){if(remain()<=0)finish();else drawSpiral()}},500);
+setInterval(markPlantDay,60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){markPlantDay();if(S.run&&remain()<=0)finish();else render()}});
+markPlantDay();if(S.run&&remain()<=0)finish();
 render();
 }
 </script>

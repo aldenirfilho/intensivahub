@@ -12,7 +12,7 @@ Repositório público de educação médica, protocolos, resumos e atualização
 
 ## 🌀 Ciclo Espiral 360X
 
-**[Ciclo Espiral 360X](https://aldenirfilho.github.io/intensivahub/flashcards/espiral/)** — seção do Códice 360X: rotina em espiral de 12 itens (TEMI, R3, Estudo X, filme, video game, organização, treino, maçonaria, religião, VM, POCUS, leitura paradidática), 1 hora por item com timer e alarme, recomeço automático e contador geral de ciclos. Feito para iPhone.
+**[Ciclo Espiral 360X](https://aldenirfilho.github.io/intensivahub/flashcards/espiral/)** — seção do Códice 360X: rotina em espiral de 13 itens (TEMI, R3, Estudo X, filme, video game, organização, treino, maçonaria, religião, VM, POCUS, leitura paradidática e 📰 Jornal Diário 360), 1 hora por bloco com timer e alarme, pesos por item, 🩺 Modo Plantão, histórico com gráfico semanal, atalho do iOS para alarme com a tela bloqueada e XP/horas somados à 🏆 Jornada do Códice. Feito para iPhone.
 
 ## Objetivo
 
