@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-05",
+ "numero": 26,
+ "tema": "Sábado de espera: ajuste fiscal adiado para segunda, Bolsa −3,56% na semana e dólar a R$ 5,70; Justiça manda Sobral repassar R$ 2,57 mi do SUS à Santa Casa; Vila Real na final da Fares Lopes; nas Pílulas, estado de mal epiléptico e reconciliação medicamentosa",
+ "jornal": "https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-05/index.html#p8",
+ "cards": [
+  [
+   "TEMI",
+   "Crise tônico-clônica de 6 minutos: já é estado de mal?",
+   "Sim: pela ILAE 2015, t1 = 5 min (t2, risco de lesão duradoura, = 30 min).",
+   "Esperar 30 min (definição antiga) atrasa o tratamento.",
+   "Trinka E et al., Epilepsia 2015"
+  ],
+  [
+   "TEMI",
+   "Estado de mal sem acesso venoso: qual benzodiazepínico e dose no adulto > 40 kg?",
+   "Midazolam IM 10 mg, dose única (AES 2016).",
+   "No RAMPART, IM foi pelo menos tão bom quanto lorazepam IV (73,4 × 63,4%).",
+   "Glauser T et al., Epilepsy Curr 2016; Silbergleit R et al., NEJM 2012"
+  ],
+  [
+   "TEMI",
+   "Qual droga de 2ª linha venceu no ESETT?",
+   "Nenhuma: levetiracetam 47%, fosfenitoína 45%, valproato 46%.",
+   "10% dos pacientes tinham crise psicogênica.",
+   "Kapur J et al., NEJM 2019"
+  ],
+  [
+   "TEMI",
+   "Crise motora parou, mas o paciente não acorda em 30 min: próximo passo?",
+   "EEG (de preferência contínuo): pode haver estado de mal não convulsivo.",
+   "Após controle clínico, 48% tinham crise elétrica e > 14% estado de mal não convulsivo.",
+   "DeLorenzo RJ et al., Epilepsia 1998"
+  ],
+  [
+   "TEMI",
+   "Benzodiazepínico no estado de mal: qual o erro mais comum?",
+   "Subdose: 1ª dose abaixo do recomendado em 76% (midazolam) e 81% (lorazepam).",
+   "Doses fracionadas pequenas atrasam a 2ª linha.",
+   "Sathe AG et al., Epilepsia 2021"
+  ],
+  [
+   "R3",
+   "Qual o erro mais comum de medicação na admissão hospitalar?",
+   "Omissão de remédio de uso contínuo (46,4% das discrepâncias não intencionais).",
+   "53,6% dos pacientes com ≥ 4 remédios tinham ao menos 1 discrepância.",
+   "Cornish PL et al., Arch Intern Med 2005"
+  ],
+  [
+   "R3",
+   "Quantas fontes, no mínimo, para a melhor história de medicamentos?",
+   "Entrevista + ao menos mais uma (sacola, receitas, farmácia, família).",
+   "Copiar a 'lista do sistema' ou a internação anterior não é reconciliar.",
+   "OMS, High 5s (reconciliação nas transições)"
+  ],
+  [
+   "R3",
+   "Paciente com valproato recebe meropeném: o que acontece?",
+   "O nível de valproato cai muito (74–89%) já em 24 h; risco de crises.",
+   "Aumentar a dose de valproato não resolve: evite a combinação.",
+   "Park MK et al., Ther Drug Monit 2012; Huang CR et al., Kaohsiung J Med Sci 2017"
+  ],
+  [
+   "R3",
+   "Passar pela UTI muda o risco de abandonar remédio crônico após a alta?",
+   "Sim: antiagregante/anticoagulante não renovado em 22,8% (UTI) × 11,8% (controles); OR ajustado 2,31.",
+   "O suspenso 'por enquanto' na UTI é o que mais fica sem voltar.",
+   "Bell CM et al., JAMA 2011"
+  ],
+  [
+   "R3",
+   "Reconciliação liderada por farmacêutico reduz o quê?",
+   "Revisitas por evento adverso a medicamento (−67%), idas ao PS (−28%) e reinternações (−19%).",
+   "Não reduziu mortalidade.",
+   "Mekonnen AB et al., BMJ Open 2016"
+  ],
+  [
+   "POCUS",
+   "Duas interfaces brilhantes no pescoço logo após a intubação: o que significa?",
+   "Tubo no esôfago: sinal do duplo trilho.",
+   "Capnografia com onda contínua continua sendo o padrão de confirmação.",
+   "Chou EH et al., Resuscitation 2015; Sahu AK et al., J Emerg Med 2020"
+  ],
+  [
+   "POCUS",
+   "Acurácia do ultrassom para confirmar o tubo traqueal?",
+   "Sensibilidade 98,2% e especificidade 95,7% (30 estudos, 2.534 pacientes).",
+   "Deslizamento só à direita sugere intubação seletiva.",
+   "Sahu AK et al., J Emerg Med 2020"
+  ],
+  [
+   "ECG",
+   "'TV' a 250/min no monitor, paciente conversando e oxímetro com pulso a 80: conduta?",
+   "Artefato: examine, procure QRS estreitos marchando no traçado e repita o ECG; não chocar.",
+   "Tremor no braço direito suja DI, DII e aVR e poupa DIII.",
+   "Knight BP et al., NEJM 1999"
+  ],
+  [
+   "VM",
+   "Intubado dessatura de repente: 1º passo e mnemônico?",
+   "Desconectar e ventilar com bolsa a 100%; DOPE: deslocamento, obstrução, pneumotórax/paciente, equipamento.",
+   "Pico alto com platô normal = resistência (obstrução, mordida), não pneumotórax.",
+   "LITFL, post-intubation hypoxia; WikEM, DOPE"
+  ]
+ ]
+}
