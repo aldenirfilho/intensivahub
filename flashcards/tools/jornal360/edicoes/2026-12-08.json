@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-08",
+ "numero": 27,
+ "tema": "Ajuste fiscal de R$ 78,4 bi, véspera de Copom e dia da padroeira de Sobral; AVC e trombose no plantão",
+ "jornal": "https://aldenirfilho.github.io/aldenirmed89/jornal-360/leitura/2026-12-08/index.html#p8",
+ "cards": [
+  [
+   "TEMI",
+   "PA máxima para iniciar trombólise no AVC isquêmico?",
+   "< 185/110 mmHg, e < 180/105 nas 24 h seguintes",
+   "Sem trombólise, tratar só se > 220/120",
+   "AHA/ASA 2019"
+  ],
+  [
+   "TEMI",
+   "Dose de alteplase no AVC?",
+   "0,9 mg/kg (máx. 90 mg), 10% em bolus e o resto em 60 min",
+   "Tenecteplase: 0,25 mg/kg em bolus, máx. 25 mg",
+   "AHA/ASA 2019"
+  ],
+  [
+   "TEMI",
+   "Janela da trombectomia com imagem favorável?",
+   "Até 24 h (DAWN 49 × 13%; DEFUSE-3 45 × 17%)",
+   "Até 6 h basta a angiotomografia com oclusão de grande vaso",
+   "NEJM 2018"
+  ],
+  [
+   "TEMI",
+   "Hora zero de quem acordou com déficit?",
+   "A última vez em que foi visto bem",
+   "Não é a hora em que acordou",
+   "AHA/ASA 2019"
+  ],
+  [
+   "TEMI",
+   "Infarto maligno de ACM em ≤ 60 anos: conduta?",
+   "Craniectomia descompressiva em até 48 h",
+   "Mortalidade de 78% para 29%, com sobreviventes com sequela",
+   "Vahedi, Lancet Neurol 2007"
+  ],
+  [
+   "TEMI",
+   "Alvo glicêmico no AVC agudo?",
+   "140–180 mg/dL",
+   "Controle intensivo não melhorou e causou hipoglicemia (SHINE)",
+   "JAMA 2019"
+  ],
+  [
+   "R3",
+   "D-dímero ajustado à idade aos 72 anos?",
+   "720 µg/L (idade × 10)",
+   "Só serve para excluir, em probabilidade baixa ou intermediária",
+   "ADJUST-PE, JAMA 2014"
+  ],
+  [
+   "R3",
+   "PERC negativo em TEP de baixa probabilidade dispensa?",
+   "O D-dímero",
+   "Vale só com probabilidade clínica baixa",
+   "ESC 2019"
+  ],
+  [
+   "R3",
+   "TEP estável com sPESI 0: onde tratar?",
+   "Em casa, com anticoagulante oral",
+   "Hipotensão = alto risco: trombólise",
+   "HOT-PE, Eur Heart J 2021"
+  ],
+  [
+   "R3",
+   "Esquema de ataque da apixabana no TEV?",
+   "10 mg 2×/dia por 7 dias, depois 5 mg 2×/dia",
+   "Sangramento maior 0,6 × 1,8% contra o esquema tradicional",
+   "AMPLIFY, NEJM 2013"
+  ],
+  [
+   "R3",
+   "Anticoagulante oral direto na SAF triplo-positiva?",
+   "Evitar: usar varfarina",
+   "Também evitar na gestação e na DRC grave",
+   "CHEST 2021"
+  ],
+  [
+   "POCUS",
+   "Femoral comum que não colapsa à compressão, sem trombo visível?",
+   "TVP",
+   "Exame de 2 pontos não vê a panturrilha",
+   "Pomero, Thromb Haemost 2013"
+  ],
+  [
+   "ECG",
+   "HSA com ondas T gigantes invertidas e QT longo?",
+   "Alteração de origem cerebral (catecolaminas)",
+   "Não mandar ao cateterismo por reflexo",
+   "LITFL"
+  ],
+  [
+   "VM",
+   "PaCO₂ alvo no neurocrítico?",
+   "35–45 mmHg",
+   "Hiperventilação só como ponte na herniação; profilática é contraindicada",
+   "BTF 2016; ESICM 2020"
+  ]
+ ]
+}
